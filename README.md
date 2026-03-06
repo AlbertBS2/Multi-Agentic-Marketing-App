@@ -8,6 +8,9 @@ The project includes:
 - A React + Vite frontend (`frontend/`)
 - A multi-agent orchestration flow (details in `architecture.md`)
 
+##
+![GIF](demo.gif)
+
 ## Architecture
 
 For technical design and internals, see `architecture.md`.
